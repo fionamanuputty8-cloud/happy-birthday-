@@ -1,0 +1,697 @@
+Part 1
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday NDUTIUS ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:linear-gradient(180deg,#050816,#12082b,#3d0c3d);
+
+overflow-x:hidden;
+
+color:white;
+
+}
+
+/* ===== BACKGROUND ===== */
+
+.stars{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+left:0;
+
+top:0;
+
+overflow:hidden;
+
+z-index:-2;
+
+}
+
+.star{
+
+position:absolute;
+
+background:white;
+
+border-radius:50%;
+
+animation:blink 2s infinite;
+
+}
+
+@keyframes blink{
+
+50%{
+
+opacity:.2;
+
+}
+
+}
+
+.moon{
+
+position:fixed;
+
+top:60px;
+
+right:60px;
+
+width:120px;
+
+height:120px;
+
+background:#fff;
+
+border-radius:50%;
+
+box-shadow:0 0 60px white;
+
+z-index:-1;
+
+}
+
+/* ===== HATI ===== */
+
+.heart{
+
+position:fixed;
+
+top:-20px;
+
+font-size:22px;
+
+animation:fall linear infinite;
+
+opacity:.8;
+
+}
+
+@keyframes fall{
+
+0%{
+
+transform:translateY(-20px);
+
+}
+
+100%{
+
+transform:translateY(110vh);
+
+}
+
+}
+
+/* ===== COVER ===== */
+
+.cover{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+text-align:center;
+
+padding:25px;
+
+}
+
+.cover h1{
+
+font-size:58px;
+
+font-family:'Dancing Script',cursive;
+
+color:#B3E5FC;
+
+text-shadow:0 0 20px hotpink;
+
+}
+
+.cover h2{
+
+margin-top:15px;
+
+font-size:26px;
+
+font-weight:300;
+
+}
+
+.cover p{
+
+margin-top:30px;
+
+font-size:18px;
+
+max-width:700px;
+
+line-height:1.8;
+
+}
+
+.btn{
+
+margin-top:40px;
+
+padding:18px 45px;
+
+background:#2196F3;
+
+color:white;
+
+font-size:20px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+transition:.4s;
+
+box-shadow:0 0 30px #ff2d75;
+
+}
+
+.btn:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 0 45px hotpink;
+
+}
+
+/* Scroll */
+
+.scroll{
+
+margin-top:70px;
+
+animation:updown 1.2s infinite;
+
+font-size:35px;
+
+}
+
+@keyframes updown{
+
+50%{
+
+transform:translateY(12px);
+
+}
+
+}
+.ending{
+padding:50px 25px;
+text-align:center;
+font-size:18px;
+line-height:1.8;
+}
+
+.ending h2{
+font-size:32px;
+color:#B3E5FC;
+margin-bottom:25px;
+}
+
+
+</style>
+</style>
+
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="moon"></div>
+
+<section class="cover">
+
+<h1>Happy Birthday</h1>
+
+<h1>NDUTIUS ❤️</h1>
+
+<h2>05 Agustus 2005</h2>
+
+<p>
+
+Selamat ulang tahun untuk seseorang yang paling spesial di hidupku.
+
+Terima kasih karena sudah hadir dan memberikan begitu banyak kebahagiaan.
+
+Hari ini aku punya hadiah kecil yang kubuat khusus untukmu.
+
+Semoga kamu menyukainya.
+
+🤍
+
+</p>
+
+<button class="btn"
+
+onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'})">
+
+🎁 Buka Hadiah
+
+</button>
+<audio id="musik" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="document.getElementById('musik').play()">
+🎵 Putar Musik
+</button>
+
+<div class="scroll">
+
+⬇️
+
+</div>
+
+</section>
+
+<!-- PART 2 DIMULAI DI SINI -->
+
+<section id="gallery"></section>
+
+<script>
+
+/* Bintang */
+
+let stars=document.querySelector(".stars");
+
+for(let i=0;i<180;i++){
+
+let s=document.createElement("div");
+
+s.className="star";
+
+s.style.width=Math.random()*3+2+"px";
+
+s.style.height=s.style.width;
+
+s.style.left=Math.random()*100+"vw";
+
+s.style.top=Math.random()*100+"vh";
+
+s.style.animationDelay=Math.random()*3+"s";
+
+stars.appendChild(s);
+
+}
+
+/* Hati */
+
+for(let i=0;i<35;i++){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="❤️";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDuration=(Math.random()*6+6)+"s";
+
+h.style.fontSize=(Math.random()*18+18)+"px";
+
+document.body.appendChild(h);
+
+}
+
+</script>
+
+
+<!-- PART 2 MULAI -->
+
+
+<section id="gallery" class="gallery">
+
+<h2>💖 Kenangan Kita</h2>
+
+<div class="photos">
+<img src="./foto1.jpg" width="300">
+<img src="./foto2.jpg" alt="Foto kita">
+<img src="./foto3.jpg" alt="Foto kita">
+</div>
+<h2>📸 Foto Cantik Jibar 💗</h2>
+
+<div class="photos">
+<img src="foto4.jpg">
+<img src="foto5.jpg">
+<img src="foto6.jpg">
+</div>
+</section>
+
+
+<section class="love-letter">
+<h2>💌 Surat Untukmu</h2>
+
+<div class="letter">
+<p>
+Sayangku ❤️
+</p>
+
+<p>
+Selamat ulang tahun untuk orang yang paling aku sayangi.
+Terima kasih sudah hadir di hidupku, menemani hari-hariku,
+dan tetap bertahan meskipun kita sering berbeda pendapat.
+</p>
+
+<p>
+Aku tahu kita tidak selalu sempurna.
+Kadang ego kita sama-sama tinggi, kadang kita saling membuat kecewa.
+Tapi percayalah, rasa sayangku ke kamu tetap besar.
+</p>
+
+<p>
+Aku ingin kita belajar lebih baik lagi,
+lebih sabar, lebih mengerti satu sama lain,
+dan tetap memilih untuk bersama.
+</p>
+
+<p>
+Semoga di umur yang baru ini kamu selalu bahagia,
+diberikan kesehatan, rezeki, dan semua impianmu bisa tercapai.
+</p>
+
+<p>
+Aku sayang kamu ❤️
+</p>
+</div>
+
+</section>
+
+
+<section class="question">
+
+<h2>Apakah kamu mau tetap bersamaku? ❤️</h2>
+
+<button onclick="yesButton()">YA ❤️</button>
+
+<button id="noBtn" onmouseover="moveButton()">TIDAK 😢</button>
+
+</section>
+
+
+<div id="confetti"></div>
+
+
+<script>
+
+function yesButton(){
+
+alert("Terima kasih sudah memilih aku ❤️ Aku sayang kamu selamanya 💕");
+
+for(let i=0;i<80;i++){
+
+let heart=document.createElement("span");
+heart.innerHTML="💖";
+heart.style.position="fixed";
+heart.style.left=Math.random()*100+"%";
+heart.style.top="50%";
+heart.style.fontSize="25px";
+heart.style.animation="fall 3s linear";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},3000);
+
+}
+
+}
+
+
+function moveButton(){
+
+let btn=document.getElementById("noBtn");
+
+btn.style.position="absolute";
+
+btn.style.left=Math.random()*80+"%";
+btn.style.top=Math.random()*80+"%";
+
+}
+
+</script>
+
+<!-- PART 2 SELESAI -->
+<!-- PART 3 MULAI -->
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI', sans-serif;
+background:linear-gradient(-45deg,#89CFF0,#BDE0FE,#A2D2FF,#CAF0F8);
+background-size:400% 400%;
+animation:bgMove 10s ease infinite;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+
+@keyframes bgMove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+
+h1,h2{
+text-shadow:0 0 15px rgba(255,255,255,.8);
+}
+
+
+.gallery{
+padding:30px 15px;
+}
+
+
+.photos{
+display:flex;
+overflow-x:auto;
+gap:15px;
+padding:15px;
+}
+
+
+.photos img{
+width:220px;
+height:280px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+
+.love-letter{
+padding:30px 20px;
+}
+
+
+.letter{
+background:rgba(255,255,255,.2);
+backdrop-filter:blur(10px);
+padding:25px;
+border-radius:25px;
+line-height:1.8;
+}
+
+
+.question{
+padding:40px 20px;
+}
+
+
+button{
+padding:15px 35px;
+margin:10px;
+border:none;
+border-radius:50px;
+font-size:18px;
+cursor:pointer;
+background:#3FA9F5;
+color:white;
+box-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+
+/* KUE ULANG TAHUN */
+
+.cake{
+margin:40px auto;
+width:180px;
+height:120px;
+position:relative;
+}
+
+
+.layer{
+position:absolute;
+bottom:0;
+width:180px;
+height:50px;
+background:#64B5F6;
+border-radius:15px;
+}
+
+
+.layer2{
+position:absolute;
+bottom:45px;
+width:150px;
+height:40px;
+left:15px;
+background:#BBDEFB;
+border-radius:15px;
+}
+
+
+.candle{
+position:absolute;
+bottom:85px;
+left:85px;
+width:10px;
+height:45px;
+background:white;
+}
+
+
+.flame{
+position:absolute;
+top:-25px;
+left:-5px;
+font-size:25px;
+animation:flicker .7s infinite alternate;
+}
+
+
+@keyframes flicker{
+from{transform:scale(1)}
+to{transform:scale(1.3)}
+}
+
+
+@keyframes fall{
+
+from{
+transform:translateY(-100vh) rotate(0);
+opacity:1;
+}
+
+to{
+transform:translateY(100vh) rotate(360deg);
+opacity:0;
+}
+
+}
+
+</style>
+
+
+<div class="cake">
+
+<div class="layer"></div>
+
+<div class="layer2"></div>
+
+<div class="candle">
+<div id="api" class="flame">🔥</div>
+</div>
+
+
+<button onclick="tiupLilin()">
+🎂 Tiup Lilin
+</button>
+
+
+</div>
+<section class="hope">
+
+
+<h2>💌 Harapanku Untuk Kita</h2>
+
+<p>
+Aku berharap kita selalu bisa saling menjaga,
+saling menguatkan, dan tetap memilih satu sama lain
+dalam keadaan apa pun.
+</p>
+
+<p>
+Semoga langkah kita selalu diberi kebahagiaan,
+dan semoga cerita kita terus menjadi cerita yang indah.
+</p>
+
+<p>
+Aku sayang kamu, sekarang dan seterusnya ❤️
+</p>
+
+</section>
+<section class="ending">
+
+<h2>💙 Terima Kasih Sayang 💙</h2>
+
+<p>
+Terima kasih sudah hadir di hidupku.
+Terima kasih sudah menjadi alasan aku tersenyum,
+menjadi tempat aku bercerita, dan menjadi seseorang yang selalu ingin aku bahagiakan.
+</p>
+
+<p>
+Aku tahu kita tidak selalu sempurna.
+Kita pernah marah, kecewa, dan saling membuat sedih.
+Tapi aku berharap kita selalu belajar untuk saling memahami,
+saling menjaga, dan tetap memilih satu sama lain.
+</p>
+
+<p>
+Di hari spesialmu ini, aku hanya ingin kamu tahu...
+aku bangga memiliki kamu.
+Semoga langkahmu selalu dipenuhi kebahagiaan,
+kesehatan, dan semua impianmu bisa tercapai.
+</p>
+<script>
+function tiupLilin(){
+document.getElementById("api").innerHTML="💨";
+alert("Semoga semua harapan dan impianmu terkabul ❤️");
+}
+</script>
+<!-- PART 3 SELESAI -->
+</body>
+</html>
